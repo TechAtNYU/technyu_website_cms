@@ -1,11 +1,12 @@
 // index.ts - Schema exports
 // Documents
-import teamMember from './teamMember'
+import profile from './profile'
 import program from './program'
 import value from './value'
-import eboardBio from './eboardBio'
 
 // Legacy documents (can be deprecated after migration)
+import teamMember from './teamMember'
+import eboardBio from './eboardBio'
 import programRole from './programRole'
 import faq from './faq'
 import companyLogo from './companyLogo'
@@ -43,12 +44,13 @@ export const schemaTypes = [
   ctaSection,
 
   // 3. Documents (can now reference objects and sections)
-  teamMember,
+  profile,
   program,
   value,
-  eboardBio,
 
   // 4. Legacy documents (keep for backwards compatibility during migration)
+  teamMember,
+  eboardBio,
   programRole,
   faq,
   companyLogo,
